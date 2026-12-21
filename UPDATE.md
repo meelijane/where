@@ -1,3 +1,11 @@
+# RETIRED — DO NOT RUN
+
+Milly retired this site on 21 Dec 2026 for privacy reasons. The scheduled
+agent must not write status, notes, history or a feed, must not commit, and
+should stop. Ask Milly to delete the scheduled task.
+
+---
+
 # Whereabouts update — agent runbook
 
 This is the instruction set for the scheduled Claude agent that keeps
